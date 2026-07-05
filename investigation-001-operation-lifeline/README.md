@@ -247,34 +247,77 @@ Skills:
 ## Repository Structure
 
 ```text
-investigation-001-operation-lifeline/
+Investigations/
 │
 ├── README.md
 │
-├── docs/
-│   ├── investigation-overview.md
-│   ├── mission-1-arrival.md
-│   ├── mission-2-first-contact.md
-│   ├── mission-3-following-the-evidence.md
-│   ├── mission-4-successful-login.md
-│   ├── mission-5-timeline.md
-│   ├── mission-6-threat-assessment.md
-│   └── lessons-learned.md
+├── Investigation-001-Operation-Lifeline/
+│   │
+│   ├── README.md
+│   │
+│   ├── learner-version/
+│   │   ├── docs/
+│   │   │   ├── investigation-overview.md
+│   │   │   ├── mission-1-arrival.md
+│   │   │   ├── mission-2-first-contact.md
+│   │   │   ├── mission-3-following-the-evidence.md
+│   │   │   ├── mission-4-successful-login.md
+│   │   │   ├── mission-5-building-the-timeline.md
+│   │   │   ├── mission-6-threat-assessment.md
+│   │   │   └── mission-7-final-report.md
+│   │   │
+│   │   ├── templates/
+│   │   │   ├── investigation-notes-template.md
+│   │   │   ├── evidence-log-template.md
+│   │   │   ├── timeline-template.md
+│   │   │   └── incident-report-template.md
+│   │   │
+│   │   └── hints/
+│   │       ├── mission-1-hints.md
+│   │       ├── mission-2-hints.md
+│   │       └── mission-3-hints.md
+│   │
+│   ├── completed-version/
+│   │   ├── mission-notes/
+│   │   │   ├── mission-1-arrival.md
+│   │   │   ├── mission-2-first-contact.md
+│   │   │   ├── mission-3-following-the-evidence.md
+│   │   │   ├── mission-4-successful-login.md
+│   │   │   ├── mission-5-building-the-timeline.md
+│   │   │   ├── mission-6-threat-assessment.md
+│   │   │   └── mission-7-final-report.md
+│   │   │
+│   │   ├── kql/
+│   │   │   ├── failed-logins.kql
+│   │   │   ├── successful-logins.kql
+│   │   │   ├── source-ip-analysis.kql
+│   │   │   └── timeline-analysis.kql
+│   │   │
+│   │   ├── screenshots/
+│   │   │   ├── azure-environment.png
+│   │   │   ├── sentinel-dashboard.png
+│   │   │   ├── failed-logins.png
+│   │   │   └── investigation-timeline.png
+│   │   │
+│   │   ├── timeline.md
+│   │   ├── lessons-learned.md
+│   │   └── report/
+│   │       └── final-incident-report.pdf
+│   │
+│   └── website-assets/
+│       ├── images/
+│       ├── dashboards/
+│       └── downloadable-templates/
 │
-├── kql/
-│   ├── failed-logins.kql
-│   ├── successful-logins.kql
-│   ├── source-ip-analysis.kql
-│   └── timeline-analysis.kql
+├── Investigation-002-Operation-Silent-Current/
+├── Investigation-003-Operation-Ghost-User/
+├── Investigation-004-Operation-Blackout/
 │
-├── screenshots/
-│   ├── azure-environment.png
-│   ├── sentinel-dashboard.png
-│   ├── failed-logins.png
-│   └── investigation-timeline.png
-│
-└── report/
-    └── final-incident-report.pdf
+└── Historical-Investigations/
+    ├── Stuxnet/
+    ├── SolarWinds/
+    ├── Colonial-Pipeline/
+    └── Target/
 ```
 
 ---
