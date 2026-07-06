@@ -250,8 +250,23 @@ Skills:
 Investigations/
 │
 ├── README.md
+|
+├── research/
+|   |
+│   ├── 001-operation-lifeline/
+|     ├── screenshots/
+|     ├── kql/
+|     │   ├── successful-logons.kql
+|     │   ├── failed-logons.kql
+|     │   ├── process-creation.kql
+|     │   ├── scheduled-task-activity.kql
+|     │   ├── powershell-and-task-processes.kql
+|     │   ├── account-timeline.kql
+|     │   └── eventid-summary.kql
+|     ├── timeline.md
+|     └── final-report.md
 │
-├── Investigation-001-Operation-Lifeline/
+├── investigation-001-Operation-Lifeline/
 │   │
 │   ├── README.md
 │   │

@@ -1,0 +1,8 @@
+// Purpose:
+// Follow a specific account through time.
+//
+// Useful for investigations centered on a user.
+
+SecurityEvent
+| where Account contains "socadmin"
+| sort by TimeGenerated asc

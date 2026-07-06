@@ -1,0 +1,8 @@
+// Purpose:
+// Summarize all Event IDs collected.
+//
+// Useful for understanding available telemetry.
+
+SecurityEvent
+| summarize Count=count() by EventID
+| sort by Count desc

@@ -1,0 +1,10 @@
+// Purpose:
+// Track PowerShell, cmd, schtasks, and notepad activity.
+//
+// Used to reconstruct the activity timeline.
+
+SecurityEvent
+| where EventID == 4688
+| where NewProcessName has_any ("powershell.exe", "cmd.exe", "schtasks.exe", "notepad.exe")
+| project TimeGenerated, Computer, Account, NewProcessName, CommandLine, ParentProcessName
+| sort by TimeGenerated asc

@@ -1,0 +1,12 @@
+// Purpose:
+// Identify scheduled task creation and modification.
+//
+// 4698 = Scheduled task created
+// 4700 = Scheduled task enabled
+// 4701 = Scheduled task disabled
+// 4702 = Scheduled task updated
+
+SecurityEvent
+| where EventID in (4698, 4700, 4701, 4702)
+| project TimeGenerated, Computer, Account, EventID, Activity, Task, CommandLine
+| sort by TimeGenerated desc

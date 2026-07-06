@@ -1,0 +1,9 @@
+// Purpose:
+// Identify newly created processes.
+//
+// Event ID 4688 = Process creation
+
+SecurityEvent
+| where EventID == 4688
+| project TimeGenerated, Computer, Account, NewProcessName, CommandLine, ParentProcessName
+| sort by TimeGenerated desc

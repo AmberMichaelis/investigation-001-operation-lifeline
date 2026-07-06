@@ -1,0 +1,9 @@
+// Purpose:
+// Identify failed logon attempts.
+//
+// Event ID 4625 = Failed logon
+
+SecurityEvent
+| where EventID == 4625
+| project TimeGenerated, Computer, Account, IpAddress, FailureReason, Activity
+| sort by TimeGenerated desc

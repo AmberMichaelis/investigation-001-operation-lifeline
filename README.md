@@ -219,8 +219,18 @@ Investigations may include:
 Investigations/
 │
 ├── README.md
+|
+├── research/
+|   |
+│   ├── 001-operation-lifeline/
+│       ├── screenshots/
+│       ├── kql/
+│       ├── notes/
+│       ├── architecture/
+│       ├── findings/
+│       └── final-report/
 │
-├── Investigation-001-Operation-Lifeline/
+├── investigation-001-Operation-Lifeline/
 │   │
 │   ├── README.md
 │   │

@@ -1,0 +1,9 @@
+// Purpose:
+// Identify successful logons to the VM.
+//
+// Event ID 4624 = Successful logon
+
+SecurityEvent
+| where EventID == 4624
+| project TimeGenerated, Computer, Account, LogonType, IpAddress, Activity
+| sort by TimeGenerated desc
