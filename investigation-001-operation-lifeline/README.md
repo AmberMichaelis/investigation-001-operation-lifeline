@@ -250,89 +250,38 @@ Skills:
 Investigations/
 │
 ├── README.md
-|
-├── research/
-|   |
-│   ├── 001-operation-lifeline/
-|     ├── screenshots/
-|     ├── kql/
-|     │   ├── successful-logons.kql
-|     │   ├── failed-logons.kql
-|     │   ├── process-creation.kql
-|     │   ├── scheduled-task-activity.kql
-|     │   ├── powershell-and-task-processes.kql
-|     │   ├── account-timeline.kql
-|     │   └── eventid-summary.kql
-|     ├── timeline.md
-|     └── final-report.md
 │
-├── investigation-001-Operation-Lifeline/
+├── research/
+│   └── 001-operation-lifeline/
+│
+├── investigation-001-operation-lifeline/
 │   │
 │   ├── README.md
 │   │
-│   ├── learner-version/
-│   │   ├── docs/
-│   │   │   ├── investigation-overview.md
-│   │   │   ├── mission-1-arrival.md
-│   │   │   ├── mission-2-first-contact.md
-│   │   │   ├── mission-3-following-the-evidence.md
-│   │   │   ├── mission-4-successful-login.md
-│   │   │   ├── mission-5-building-the-timeline.md
-│   │   │   ├── mission-6-threat-assessment.md
-│   │   │   └── mission-7-final-report.md
-│   │   │
-│   │   ├── templates/
-│   │   │   ├── investigation-notes-template.md
-│   │   │   ├── evidence-log-template.md
-│   │   │   ├── timeline-template.md
-│   │   │   └── incident-report-template.md
-│   │   │
-│   │   └── hints/
-│   │       ├── mission-1-hints.md
-│   │       ├── mission-2-hints.md
-│   │       └── mission-3-hints.md
-│   │
-│   ├── completed-version/
-│   │   ├── mission-notes/
-│   │   │   ├── mission-1-arrival.md
-│   │   │   ├── mission-2-first-contact.md
-│   │   │   ├── mission-3-following-the-evidence.md
-│   │   │   ├── mission-4-successful-login.md
-│   │   │   ├── mission-5-building-the-timeline.md
-│   │   │   ├── mission-6-threat-assessment.md
-│   │   │   └── mission-7-final-report.md
-│   │   │
-│   │   ├── kql/
-│   │   │   ├── failed-logins.kql
-│   │   │   ├── successful-logins.kql
-│   │   │   ├── source-ip-analysis.kql
-│   │   │   └── timeline-analysis.kql
-│   │   │
-│   │   ├── screenshots/
-│   │   │   ├── azure-environment.png
-│   │   │   ├── sentinel-dashboard.png
-│   │   │   ├── failed-logins.png
-│   │   │   └── investigation-timeline.png
-│   │   │
+│   ├── portfolio/
+│   │   ├── executive-summary.md
+│   │   ├── findings.md
 │   │   ├── timeline.md
-│   │   ├── lessons-learned.md
-│   │   └── report/
-│   │       └── final-incident-report.pdf
+│   │   └── screenshots/
 │   │
-│   └── website-assets/
-│       ├── images/
-│       ├── dashboards/
-│       └── downloadable-templates/
+│   ├── learner-version/
+│   │   ├── missions/
+│   │   ├── templates/
+│   │   └── hints/
+│   │
+│   └── completed-version/
+│       ├── mission-solutions/
+│       ├── kql/
+│       ├── screenshots/
+│       ├── timeline.md
+│       ├── lessons-learned.md
+│       └── final-report.md
 │
-├── Investigation-002-Operation-Silent-Current/
-├── Investigation-003-Operation-Ghost-User/
-├── Investigation-004-Operation-Blackout/
+├── investigation-002-operation-silent-current/
+├── investigation-003-operation-ghost-user/
+├── investigation-004-operation-blackout/
 │
-└── Historical-Investigations/
-    ├── Stuxnet/
-    ├── SolarWinds/
-    ├── Colonial-Pipeline/
-    └── Target/
+└── historical-investigations/
 ```
 
 ---
